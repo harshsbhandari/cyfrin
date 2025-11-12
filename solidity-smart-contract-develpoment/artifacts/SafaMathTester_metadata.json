@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.26+commit.8a97fa7a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"SafeMathTester.sol": "SafaMathTester"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"SafeMathTester.sol": {
+			"keccak256": "0xdada3ec676aa7dc1babea0abfafe770c6e14f1fc1bd6f97d03dae87aed25ebef",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://49124c9ff892c8a17c71d45f81f94f7b4b7f968b726ec8ab31b0593a184beca7",
+				"dweb:/ipfs/Qme4kRmqNtAVeQwiMxKco7zWYTevWHcrcc95wA4ysVHqst"
+			]
+		}
+	},
+	"version": 1
+}

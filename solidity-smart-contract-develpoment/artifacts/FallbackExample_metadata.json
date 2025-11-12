@@ -1,0 +1,54 @@
+{
+	"compiler": {
+		"version": "0.8.26+commit.8a97fa7a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"stateMutability": "payable",
+				"type": "fallback"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"FallbackExample.sol": "FallbackExample"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"FallbackExample.sol": {
+			"keccak256": "0x04e89bb3f88097fd81f7eb34c006d58871a29775fb935239db599224ec6e4f4b",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://a6dd74a62689937c771017966c13fb569c81d3c0c07e12f76f836d0a4e4f05de",
+				"dweb:/ipfs/QmYWayFT3gMsj8RR6DBnZEq2Fjj4PdJ145casQYzYVSfEt"
+			]
+		}
+	},
+	"version": 1
+}
